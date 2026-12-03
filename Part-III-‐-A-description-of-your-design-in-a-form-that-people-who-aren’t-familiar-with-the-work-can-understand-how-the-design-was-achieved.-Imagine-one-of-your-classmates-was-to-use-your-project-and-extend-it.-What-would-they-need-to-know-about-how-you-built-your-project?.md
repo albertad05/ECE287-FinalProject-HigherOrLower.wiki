@@ -1,6 +1,6 @@
 ## Design
 
-Various design elements have been implemented within our Higher or Lower design so as to enable the game to function properly. These include: a finite state machine, card memory, pseudo random number generator, comparison feature, score-keeping and a game over detection function.
+Various design elements have been implemented within our Higher or Lower design so as to enable the game to function properly. These include: a finite state machine, card memory, pseudorandom number generator, comparison feature, score keeping and a game over detection function.
 
 ## Card Memory
 
