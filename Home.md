@@ -1,4 +1,4 @@
-# Welcome to The Higher or Lower Card Game
+# Welcome to The Higher or Lower Card Game Wiki
 
 ## Project Overview
 
