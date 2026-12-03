@@ -10,15 +10,13 @@ Whilst the rank of a card is used to assess if a player has successfully predict
 
 ## Pseudorandom Number Generator
 
-As previously mentioned, a pseudo-random number generator is included in our design in order to help to shuffle the pack of cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable.
-
-This design element thus introduces variety to the card dealing process and therefore leads to differing game play each time.
+As previously mentioned, a pseudorandom number generator is included in our design in order to help to shuffle the pack of cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable.
 
 ## Finite State Machine
 
 A finite state machine is used to manage which stage of the game is currently being played. Although various design elements exist, these do not all function simultaneously. Instead, stages in the game are grouped together and managed by the FSM.
 
-Initially, the game exists in an idle state. Following this, the game moves on to relevant phases including; shuffling, card dealing, processing player inputs, comparing cards and score-keeping. Finally, following the fulfillment of the game over criterion, the system transitions into a game over state.
+Initially, the game exists in an idle state. Following this, the game moves on to relevant phases including; shuffling, card dealing, processing player inputs, comparing cards and score keeping. Finally, following the fulfillment of the game over criterion, the system transitions into a game over state.
 
 Utilizing a finite state machine proved to simplify the coding process and helped to manage when particular processes should occur.
 
@@ -34,7 +32,7 @@ Upon entering the game over state, the system analyses each player’s score. Sh
 
 ## Reset
 
-Players can reset the game and so play additional games, without needing to reprogrammed the board. Upon being pressed, the reset button causes the game to return to its original state, resets relevant game data and sets up the card pack for re-shuffling.
+Players can reset the game and so play additional games, without needing to reprogrammed the board. Upon being pressed, the reset button causes the game to return to its original state, resets relevant game data and sets up the card pack for reshuffling.
 
 ## Future Development
 
