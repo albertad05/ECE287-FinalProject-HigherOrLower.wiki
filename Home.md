@@ -3,7 +3,7 @@
 ## Project Overview
 
 Our project is a two-player Higher or Lower card game
-implemented in Verilog using the DE1-SoC CD.
+implemented in Verilog using the DE1-SoC FPGA.
 
 The objective of the game is to correctly predict
 whether the next card drawn will have a higher or
