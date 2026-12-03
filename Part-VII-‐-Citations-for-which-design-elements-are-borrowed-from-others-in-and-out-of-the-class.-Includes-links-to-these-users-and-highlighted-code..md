@@ -1,4 +1,4 @@
-## Citations and Novelty
+## Citations
 
 Throughout ECE 287 we have learned digital design principals and a Verilog programming language. Our project has been designed and created using these new found skills.
 
