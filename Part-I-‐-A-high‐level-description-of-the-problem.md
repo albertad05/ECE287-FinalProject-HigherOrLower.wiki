@@ -1,1 +1,24 @@
-In this project, our main goal was to create a card game in which we chose to do the highly popular card game called Higher or Lower also known as High-Low. Higher or Lower is a card game in which involves two players that guess if the current card pulled will either be higher or lower than the card that will be pulled next. Whether their guess is correct will allow them to earn a point and continue guessing. In this case, if their guess would to be wrong, that player's turn will end and the next player's turn will begin. This sequence will continue until all fifty-two cards have been drawn and the highest scoring player will win, players that have the same amount of points will result in a draw. If the players wish to restart the game, they can hit the reset button in which will reshuffle all the cards and reset the scores back to zero.
+# Higher or Lower Card Game
+
+## Project Overview
+
+Our project is a two-player Higher or Lower card game
+implemented in Verilog using the DE1-SoC CD.
+
+The objective of the game is to correctly predict
+whether the next card drawn will have a higher or
+lower rank than the current card drawn.
+
+## Project Features
+
+- Standard fifty-two card deck
+- Card rank and suit identification
+- Pseudorandom card shuffling
+- Two-player scoring system
+- FSM
+- Winner detection
+
+## Project Members
+
+- Andrew Albert
+- Brayden Beckman
