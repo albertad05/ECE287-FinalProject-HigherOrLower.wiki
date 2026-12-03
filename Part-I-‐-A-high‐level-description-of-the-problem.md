@@ -1,24 +1,7 @@
-# Higher or Lower Card Game
+## The Creation of Higher or Lower (High-Low)
 
-## Project Overview
+The goal of our project was to design and implement a two-player Higher or Lower card game using Verilog and the DE1-SoC CD board. The objective of the game is for players to correctly predict whether the next card drawn from a standard fifty-two card deck will have a higher or lower rank than the current card drawn. Players earn points based on their predictions, and the player with the highest score at the end of the game wins.
 
-Our project is a two-player Higher or Lower card game
-implemented in Verilog using the DE1-SoC CD.
+The main challenge of this project was recreating a traditional card game entirely through digital hardware. This required developing a system capable of storing and shuffling cards, identifying their ranks and suits, tracking player scores, processing user inputs, and determining the winner.
 
-The objective of the game is to correctly predict
-whether the next card drawn will have a higher or
-lower rank than the current card drawn.
-
-## Project Features
-
-- Standard fifty-two card deck
-- Card rank and suit identification
-- Pseudorandom card shuffling
-- Two-player scoring system
-- FSM
-- Winner detection
-
-## Project Members
-
-- Andrew Albert
-- Brayden Beckman
+To accomplish this, our design incorporates a FSM (finite state machine), memory, and pseudorandom number generator. These components work together to create an interactive card game that can be played and restarted directly on the board.
