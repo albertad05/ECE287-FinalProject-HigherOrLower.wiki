@@ -15,7 +15,7 @@ lower rank than the current card drawn.
 - Card rank and suit identification
 - Pseudorandom card shuffling
 - Two-player scoring system
-- FSM
+- Finite state machine
 - Winner detection
 
 ## Project Members
