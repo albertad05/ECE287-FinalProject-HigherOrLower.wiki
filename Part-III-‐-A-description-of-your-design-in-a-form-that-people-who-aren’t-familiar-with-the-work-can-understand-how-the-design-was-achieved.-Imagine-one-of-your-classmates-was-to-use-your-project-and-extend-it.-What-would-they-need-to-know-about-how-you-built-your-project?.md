@@ -10,7 +10,7 @@ Whilst the rank of a card is used to assess if a player has successfully predict
 
 ## Pseudorandom Number Generator
 
-As previously mentioned, a pseudorandom number generator is included in our design in order to help shuffle the pack of cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable.
+As previously mentioned, a pseudorandom number generator is included in our design in order to help shuffle the cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable.
 
 ## Finite State Machine
 
