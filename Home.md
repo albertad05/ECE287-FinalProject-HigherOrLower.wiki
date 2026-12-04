@@ -16,7 +16,7 @@ lower rank than the current card drawn.
 - Pseudorandom card shuffling
 - Two-player scoring system
 - Finite state machine
-- Winner detection
+- Winner and game over detection
 
 ## Project Members
 
