@@ -6,7 +6,7 @@ The video illustrates how cards can be drawn, how users can make higher or lower
 
 ## Operation
 
-Include images which show various stages of the project operation. This should also include the winning situation.
+![FPGA Board](YOUR_IMAGE_URL)
 
 ## Video
 
