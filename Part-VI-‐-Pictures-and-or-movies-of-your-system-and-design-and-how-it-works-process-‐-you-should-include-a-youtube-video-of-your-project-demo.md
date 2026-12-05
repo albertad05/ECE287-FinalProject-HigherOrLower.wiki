@@ -6,9 +6,10 @@ The video illustrates how cards can be drawn, how users can make higher or lower
 
 ## Operation
 
-<img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.png?raw=true" width="500">
-<img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png?raw=true" width="500">
-https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png
+<img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.png?raw=true" width="350">
+<img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png?raw=true" width="350">
+<img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1095.png?raw=true" width="350">
+
 ## Video
 
 Below is a video which further demonstrates our finished project and its operation.
