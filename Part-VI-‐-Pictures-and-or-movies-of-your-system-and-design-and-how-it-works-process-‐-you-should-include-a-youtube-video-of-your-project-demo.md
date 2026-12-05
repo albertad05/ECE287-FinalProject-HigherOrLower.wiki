@@ -6,12 +6,28 @@ The video illustrates how cards can be drawn, how users can make higher or lower
 
 ## Visuals
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.png?raw=true" width="275">
+      <br>
+      <em>Figure 1: Active Gameplay</em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1095.png?raw=true" width="275">
+      <br>
+      <em>Figure 2: Player 1 Victory</em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png?raw=true" width="275">
+      <br>
+      <em>Figure 3: Player 2 Victory</em>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.png?raw=true" width="275">
-  <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1095.png?raw=true" width="275">
-  <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png?raw=true" width="275">
-  <br>
-  <em>From left to right: Active gameplay, Player 1 victory, and Player 2 victory.</em>
+  <em>Demonstration of active gameplay and both possible player victories on the DE1-SoC FPGA board.</em>
 </p>
 
 ## Video
