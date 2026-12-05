@@ -6,7 +6,7 @@ The video illustrates how cards can be drawn, how users can make higher or lower
 
 ## Operation
 
-![FPGA Board](YOUR_IMAGE_URL)
+![FPGA Board](https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.HEIC)
 
 ## Video
 
