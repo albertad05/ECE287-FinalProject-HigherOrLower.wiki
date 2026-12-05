@@ -4,7 +4,7 @@ Images and video are shown below of our Higher or Lower project in operation on 
 
 The video illustrates how cards can be drawn, how users can make higher or lower predictions, and demonstrates scoring, role change and the winning situation.
 
-## Operation
+## Visuals
 
 <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1093.png?raw=true" width="350">
 <img src="https://github.com/albertad05/ECE287-FinalProject-HigherOrLower/blob/main/IMG_1094.png?raw=true" width="350">
@@ -14,4 +14,10 @@ The video illustrates how cards can be drawn, how users can make higher or lower
 
 Below is a video which further demonstrates our finished project and its operation.
 
-[Higher or Lower FPGA Project Demo] YOUR_YOUTUBE_LINK
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=5SzYd_HaJ2s">
+    <img src="https://img.youtube.com/vi/5SzYd_HaJ2s/0.jpg" width="500">
+  </a>
+  <br>
+  <em>Click the image to watch our project demonstration.</em>
+</p>
