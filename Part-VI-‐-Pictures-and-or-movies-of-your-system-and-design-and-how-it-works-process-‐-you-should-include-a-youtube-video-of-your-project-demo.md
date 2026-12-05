@@ -1,1 +1,15 @@
-## Youtube Video and Pictures
+## Pictures and Project Demonstration
+
+Images and video are shown below of our Higher or Lower project in operation on the DE1-SoC FPGA board. They illustrate how users can interact with the system as well as how the system presents data to users in the form of seven segment and HEX displays.
+
+The video illustrates how cards can be drawn, how users can make higher or lower predictions, and demonstrates scoring, role change and the winning situation.
+
+## Operation
+
+Include images which show various stages of the project operation. This should also include the winning situation.
+
+## Video
+
+Below is a video which further demonstrates our finished project and its operation.
+
+[Higher or Lower FPGA Project Demo] YOUR_YOUTUBE_LINK
