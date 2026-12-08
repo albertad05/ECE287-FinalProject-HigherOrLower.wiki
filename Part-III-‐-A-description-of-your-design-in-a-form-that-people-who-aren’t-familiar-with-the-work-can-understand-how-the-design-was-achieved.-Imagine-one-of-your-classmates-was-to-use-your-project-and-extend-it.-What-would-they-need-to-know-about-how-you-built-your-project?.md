@@ -10,7 +10,13 @@ Whilst the rank of a card is used to assess if a player has successfully predict
 
 ## Pseudorandom Number Generator
 
-As previously mentioned, a pseudorandom number generator is included in our design in order to help shuffle the cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable.
+As previously mentioned, a pseudorandom number generator is included in our design in order to help shuffle the cards. If this were not performed, the cards would always be dealt out in the same sequence, resulting in the game becoming highly predictable. 
+
+A 6-bit Linear Feedback Shift Register (LFSR) is used to produce pseudorandom numbers which represent card memory locations. On pressing of the start button, a seed value is produced by a continuously running 50MHz clock. This enables the seed to differ between different games. Only memory locations 0-51 are accepted.
+
+The addresses are then utilized within the FSM to exchange cards and prevent both duplicate and missing cards. After one-thousand shuffles, there has therefore been fifty-two-thousand card exchanges and the game can then begin.
+
+By using a time dependent seed value and multiple shuffles, it is hoped that card order will be further randomized and highly unpredictable. Cards are then accessed one at a time from memory when the game has begun.
 
 ## Finite State Machine
 
