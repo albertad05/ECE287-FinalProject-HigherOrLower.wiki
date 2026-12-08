@@ -18,6 +18,8 @@ The addresses are then utilized within the FSM to exchange cards and prevent bot
 
 By using a time dependent seed value and multiple shuffles, it is hoped that card order will be further randomized and highly unpredictable. Cards are then accessed one at a time from memory when the game has begun.
 
+# NOTE: When the reset button is pressed, that's when the constant seed 1D is chosen.
+
 ## Finite State Machine
 
 A finite state machine is used to manage which stage of the game is currently being played. Although various design elements exist, these do not all function simultaneously. Instead, stages in the game are grouped together and managed by the FSM.
